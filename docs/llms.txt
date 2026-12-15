@@ -10,6 +10,10 @@ Platforms block agents even when they identify themselves, because an admitted a
 pip install git+https://github.com/Aitherium/awpermit
 ```
 
+## In Claude Code
+
+- command: `awpermit verify` (awsh)
+
 ## Use it in 30 seconds
 
 Mint a permit with a spend cap and watch the platform refuse the purchase over it.
